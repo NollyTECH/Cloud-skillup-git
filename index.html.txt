@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#4f46e5,#06b6d4);
+    color:white;
+    padding:25px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    font-size:28px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffd166;
+}
+
+.hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    height:80vh;
+    padding:20px;
+    background:white;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.hero h2{
+    font-size:52px;
+    color:#222;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:18px;
+    color:#666;
+    margin-bottom:35px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 35px;
+    background:#4f46e5;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#372fd0;
+    transform:translateY(-3px);
+}
+
+section{
+    padding:70px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:36px;
+    margin-bottom:50px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 18px 35px rgba(0,0,0,.12);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#4f46e5;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:20px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#111827;
+    color:white;
+}
+
+@media(max-width:768px){
+
+.about{
+grid-template-columns:1fr;
+}
+
+.hero h2{
+font-size:36px;
+}
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:15px;
+}
+
+nav a{
+margin:0 10px;
+}
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>MyWebsite</h1>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h2>Create Beautiful Things</h2>
+
+<p>
+A modern responsive landing page built with only HTML and CSS.
+Perfect for your GitHub portfolio or personal website.
+</p>
+
+<a href="#services" class="btn">Explore</a>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>💻 Web Design</h3>
+<p>Create responsive websites with clean layouts and modern design.</p>
+</div>
+
+<div class="card">
+<h3>🚀 Development</h3>
+<p>Fast, secure and scalable web applications using modern technologies.</p>
+</div>
+
+<div class="card">
+<h3>🎨 UI/UX</h3>
+<p>Simple and beautiful user experiences that people enjoy using.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About</h2>
+
+<div class="about">
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900" alt="Workspace">
+
+</div>
+
+<div>
+
+<h2>Who We Are</h2>
+
+<br>
+
+<p>
+We build elegant websites that are simple, responsive, and fast. This
+template is designed for beginners and professionals who want a beautiful
+GitHub Pages website.
+</p>
+
+<br>
+
+<p>
+Customize the colors, images, and text to make it your own.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Get In Touch</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Email</h3>
+
+<p>hello@example.com</p>
+
+</div>
+
+<div class="card">
+
+<h3>GitHub</h3>
+
+<p>github.com/yourusername</p>
+
+</div>
+
+<div class="card">
+
+<h3>Location</h3>
+
+<p>Your City, Country</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 MyWebsite | Built with HTML & CSS</p>
+
+</footer>
+
+</body>
+</html>
